@@ -1,0 +1,300 @@
+{
+  "signedIn": true,
+  "role": "Visitor",
+  "patients": [
+    {
+      "id": 14,
+      "full_name": "Neha Roy",
+      "age": 63,
+      "phone": "0000000014"
+    },
+    {
+      "id": 13,
+      "full_name": "Anika Sen",
+      "age": 60,
+      "phone": "0000000013"
+    },
+    {
+      "id": 12,
+      "full_name": "Kiran Kumar",
+      "age": 57,
+      "phone": "0000000012"
+    },
+    {
+      "id": 11,
+      "full_name": "Diya Singh",
+      "age": 54,
+      "phone": "0000000011"
+    },
+    {
+      "id": 10,
+      "full_name": "Kabir Khan",
+      "age": 51,
+      "phone": "0000000010"
+    },
+    {
+      "id": 9,
+      "full_name": "Dev Patel",
+      "age": 48,
+      "phone": "0000000009"
+    },
+    {
+      "id": 8,
+      "full_name": "Asha Rao",
+      "age": 45,
+      "phone": "0000000008"
+    },
+    {
+      "id": 7,
+      "full_name": "Meera Nair",
+      "age": 42,
+      "phone": "0000000007"
+    },
+    {
+      "id": 6,
+      "full_name": "Rohan Iyer",
+      "age": 39,
+      "phone": "0000000006"
+    },
+    {
+      "id": 5,
+      "full_name": "Leela Shah",
+      "age": 36,
+      "phone": "0000000005"
+    },
+    {
+      "id": 4,
+      "full_name": "Vijay Das",
+      "age": 33,
+      "phone": "0000000004"
+    },
+    {
+      "id": 3,
+      "full_name": "Sana Ali",
+      "age": 30,
+      "phone": "0000000003"
+    },
+    {
+      "id": 2,
+      "full_name": "Aravind Raj",
+      "age": 27,
+      "phone": "0000000002"
+    },
+    {
+      "id": 1,
+      "full_name": "Priya Menon",
+      "age": 24,
+      "phone": "0000000001"
+    }
+  ],
+  "admissions": [
+    {
+      "id": 12,
+      "bed": "C06",
+      "patient_id": 12,
+      "reason": "Recovery",
+      "admitted": "DAY0",
+      "active": 1
+    },
+    {
+      "id": 11,
+      "bed": "C05",
+      "patient_id": 11,
+      "reason": "Observation",
+      "admitted": "DAY0",
+      "active": 1
+    },
+    {
+      "id": 10,
+      "bed": "C03",
+      "patient_id": 10,
+      "reason": "Recovery",
+      "admitted": "DAY0",
+      "active": 1
+    },
+    {
+      "id": 9,
+      "bed": "C02",
+      "patient_id": 9,
+      "reason": "Observation",
+      "admitted": "DAY-1",
+      "active": 1
+    },
+    {
+      "id": 8,
+      "bed": "B05",
+      "patient_id": 8,
+      "reason": "Recovery",
+      "admitted": "DAY-1",
+      "active": 1
+    },
+    {
+      "id": 7,
+      "bed": "B02",
+      "patient_id": 7,
+      "reason": "Observation",
+      "admitted": "DAY-1",
+      "active": 1
+    },
+    {
+      "id": 6,
+      "bed": "B01",
+      "patient_id": 6,
+      "reason": "Recovery",
+      "admitted": "DAY-2",
+      "active": 1
+    },
+    {
+      "id": 5,
+      "bed": "A08",
+      "patient_id": 5,
+      "reason": "Observation",
+      "admitted": "DAY-2",
+      "active": 1
+    },
+    {
+      "id": 4,
+      "bed": "A07",
+      "patient_id": 4,
+      "reason": "Recovery",
+      "admitted": "DAY-2",
+      "active": 1
+    },
+    {
+      "id": 3,
+      "bed": "A06",
+      "patient_id": 3,
+      "reason": "Observation",
+      "admitted": "DAY-3",
+      "active": 1
+    },
+    {
+      "id": 2,
+      "bed": "A04",
+      "patient_id": 2,
+      "reason": "Recovery",
+      "admitted": "DAY-3",
+      "active": 1
+    },
+    {
+      "id": 1,
+      "bed": "A01",
+      "patient_id": 1,
+      "reason": "Observation",
+      "admitted": "DAY-3",
+      "active": 1
+    },
+    {
+      "id": 13,
+      "patient_id": 14,
+      "bed": "A02",
+      "reason": "Observation",
+      "admitted": "DAY-6",
+      "discharged": "DAY-4",
+      "active": null
+    }
+  ],
+  "staff": [
+    {
+      "id": 1,
+      "full_name": "Dr Kavya Rao",
+      "department": "General medicine",
+      "job": "Physician"
+    },
+    {
+      "id": 2,
+      "full_name": "Dr Arun Shah",
+      "department": "Cardiology",
+      "job": "Cardiologist"
+    },
+    {
+      "id": 3,
+      "full_name": "Nila Bose",
+      "department": "Ward B",
+      "job": "Nurse"
+    }
+  ],
+  "visits": [
+    {
+      "id": 1,
+      "patient_id": 1,
+      "staff_id": 1,
+      "slot_time": "DAY0T10:30",
+      "status": "Scheduled"
+    },
+    {
+      "id": 2,
+      "patient_id": 2,
+      "staff_id": 2,
+      "slot_time": "DAY0T11:30",
+      "status": "Scheduled"
+    },
+    {
+      "id": 3,
+      "patient_id": 3,
+      "staff_id": 1,
+      "slot_time": "DAY0T12:30",
+      "status": "Scheduled"
+    },
+    {
+      "id": 4,
+      "patient_id": 4,
+      "staff_id": 2,
+      "slot_time": "DAY0T13:30",
+      "status": "Scheduled"
+    }
+  ],
+  "bills": [
+    {
+      "id": 1,
+      "description": "Lab work",
+      "amount": 1250,
+      "patient_id": 7,
+      "issued": "DAY0",
+      "paid": 1
+    },
+    {
+      "id": 2,
+      "description": "Room charges",
+      "amount": 3500,
+      "patient_id": 4,
+      "issued": "DAY0",
+      "paid": 0
+    },
+    {
+      "id": 3,
+      "description": "Consultation",
+      "amount": 800,
+      "patient_id": 1,
+      "issued": "DAY0",
+      "paid": 0
+    }
+  ],
+  "medicines": [
+    {
+      "id": 1,
+      "medicine": "Saline 500 ml",
+      "quantity": 24,
+      "expiry": "DAY-1"
+    },
+    {
+      "id": 2,
+      "medicine": "Amoxicillin 250 mg",
+      "quantity": 42,
+      "expiry": "DAY8"
+    },
+    {
+      "id": 3,
+      "medicine": "Cetirizine 10 mg",
+      "quantity": 8,
+      "expiry": "DAY135"
+    },
+    {
+      "id": 4,
+      "medicine": "Paracetamol 500 mg",
+      "quantity": 120,
+      "expiry": "DAY270"
+    }
+  ],
+  "username": "visitor"
+}

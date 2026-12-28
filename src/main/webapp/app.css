@@ -1,0 +1,419 @@
+:root {
+  --accent: #087b70;
+  --soft: #def4ee;
+  --bg: #f4f7fa;
+}
+.cross {
+  height: 34px;
+  width: 34px;
+  position: relative;
+  display: inline-block;
+  transform: rotate(-10deg);
+}
+.cross:before,
+.cross:after {
+  content: "";
+  position: absolute;
+  inset: 0 10px;
+  border-radius: 5px;
+  background: #0d8174;
+}
+.cross:after {
+  transform: rotate(90deg);
+  background: #1ab29b;
+  mix-blend-mode: multiply;
+}
+aside {
+  position: fixed;
+  inset: 0 auto 0 0;
+  background: #fff;
+  border-right: 1px solid var(--line);
+  width: 223px;
+  padding: 0 17px 22px;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+aside .brand {
+  padding: 26px 14px 36px;
+  font-size: 1.65rem;
+}
+nav {
+  display: grid;
+  gap: 7px;
+}
+nav button,
+aside button {
+  justify-content: flex-start;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #506075;
+  padding: 13px 15px;
+  gap: 14px;
+}
+nav .active {
+  color: var(--accent);
+  background: var(--soft);
+  font-weight: 750;
+}
+.aside-bottom {
+  margin-top: auto;
+}
+.demo {
+  margin: 25px 4px 14px;
+  padding: 13px;
+  background: #f5f8fa;
+  border-radius: 12px;
+  font-size: 0.875rem;
+}
+.demo small {
+  display: block;
+  margin-top: 3px;
+}
+main {
+  margin-left: 223px;
+}
+header {
+  background: white;
+  padding: 16px 3.4%;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+.hospital {
+  font-weight: 700;
+  color: #38485a;
+}
+.hospital .ico {
+  color: var(--accent);
+}
+.content {
+  max-width: 1460px;
+  margin: auto;
+  padding: 30px 3.4% 56px;
+}
+.intro {
+  margin-bottom: 25px;
+}
+.intro p {
+  font-size: 0.875rem;
+  margin-top: 7px;
+}
+.metrics,
+.panels {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.metrics {
+  grid-template-columns: repeat(4, 1fr);
+}
+.stat {
+  display: grid;
+  text-align: left;
+  padding: 20px;
+  position: relative;
+  gap: 5px;
+  justify-content: stretch;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.stat:hover {
+  background: white;
+  box-shadow: 0 5px 20px #244e6512;
+}
+.stat .tile {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.stat strong {
+  font-size: 1.9rem;
+  color: #142435;
+  letter-spacing: -0.045em;
+}
+.panels {
+  grid-template-columns: 1.3fr 1fr;
+}
+#wards {
+  padding-top: 8px;
+}
+.ward {
+  font-size: 0.875rem;
+  display: grid;
+  grid-template-columns: 60px 1fr 38px;
+  align-items: center;
+  gap: 16px;
+  margin: 19px 0;
+}
+.ward b:last-child {
+  text-align: right;
+  font-size: 0.8125rem;
+}
+.beds {
+  display: flex;
+  gap: 5px;
+}
+.beds span {
+  flex: 1;
+  background: #e8eef2;
+  height: 18px;
+  border-radius: 4px;
+}
+.beds .occupied {
+  background: #11988a;
+}
+.legend {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  gap: 20px;
+}
+.legend i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  background: #11988a;
+  margin-right: 7px;
+}
+.legend span + span i {
+  background: #e8eef2;
+}
+#alerts {
+  margin-top: 10px;
+}
+.alert {
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 12px 0;
+}
+.alert + .alert {
+  border-top: 1px solid var(--line);
+}
+.alert:last-child {
+  padding-bottom: 0;
+}
+.alert .tag {
+  white-space: nowrap;
+}
+.mobile,
+.mobilefoot {
+  display: none;
+}
+@media (max-width: 1190px) {
+  .stat {
+    padding: 16px;
+  }
+  .stat .tile {
+    position: static;
+    margin-bottom: 4px;
+    width: 34px;
+    height: 34px;
+  }
+  .stat .ico {
+    width: 19px;
+  }
+  .metrics,
+  .panels {
+    gap: 12px;
+  }
+  .panels {
+    grid-template-columns: 1.12fr 1fr;
+  }
+  .ward {
+    gap: 8px;
+  }
+  .panels .pad {
+    padding: 17px;
+  }
+}
+@media (max-width: 1040px) {
+  aside {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    border-bottom: 1px solid var(--line);
+    padding: 0 15px;
+    gap: 12px;
+  }
+  aside .brand {
+    padding: 12px 6px;
+    font-size: 1.35rem;
+  }
+  nav {
+    display: flex;
+    gap: 4px;
+    overflow: auto;
+  }
+  nav button {
+    padding: 11px;
+    white-space: nowrap;
+    font-size: 0.875rem;
+    gap: 7px;
+  }
+  .aside-bottom {
+    display: none;
+  }
+  main {
+    margin: 0;
+  }
+  .mobile {
+    display: inline-flex;
+  }
+  .mobilefoot {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+  }
+  header {
+    padding: 9px 3%;
+  }
+  .content {
+    padding-top: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .panels {
+    grid-template-columns: 1fr;
+  }
+  .hospital {
+    display: none;
+  }
+  header.row {
+    justify-content: flex-end;
+  }
+  header .inline:first-child + .inline {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .stat strong {
+    font-size: 1.55rem;
+  }
+  .stat {
+    padding: 14px;
+  }
+  .intro {
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 18px;
+  }
+  .intro .primary {
+    font-size: 0.8125rem;
+    padding: 11px;
+  }
+  .intro h1 {
+    font-size: 1.35rem;
+  }
+  .intro p {
+    font-size: 0.8125rem;
+  }
+  .content {
+    padding-inline: 4%;
+  }
+  .metrics,
+  .panels {
+    margin-bottom: 14px;
+  }
+  aside {
+    padding: 0 7px;
+    gap: 4px;
+  }
+  nav button {
+    padding: 9px;
+  }
+  .cross {
+    height: 30px;
+    width: 30px;
+  }
+  .card .row {
+    gap: 5px;
+  }
+  .panels .link {
+    font-size: 0.8125rem;
+  }
+}
+#section {
+  display: none;
+}
+@media (max-width: 1040px) {
+  nav {
+    display: none;
+  }
+  aside {
+    justify-content: space-between;
+  }
+  #section {
+    display: block;
+    width: min(55%, 210px);
+    font-size: 0.875rem;
+    font-weight: 700;
+    padding-block: 9px;
+    color: var(--accent);
+  }
+}
+.stat {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.lookup {
+  margin: 0 0 20px;
+}
+.lookup .search {
+  width: 100%;
+}
+.lookup input {
+  padding-block: 14px;
+  border-radius: 13px;
+}
+.lookup .ico {
+  top: 16px;
+}
+.hit {
+  padding: 11px 15px;
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.hit .name {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.hit .link {
+  flex: none;
+}
+.subhead {
+  margin-top: 20px;
+}
+.item {
+  font-size: 0.88rem;
+  padding: 10px 0;
+}
+.item span {
+  overflow-wrap: anywhere;
+}
+dialog > .primary {
+  margin-top: 24px;
+  width: 100%;
+}
+dialog p {
+  overflow-wrap: anywhere;
+}
+dialog h2 {
+  overflow-wrap: anywhere;
+}
+.intro {
+  margin-bottom: 18px;
+}
+@media (max-width: 760px) {
+  .intro h1 {
+    font-size: 1.25rem;
+  }
+  .lookup {
+    margin-bottom: 12px;
+  }
+}
